@@ -56,5 +56,5 @@ else:
 
 st.caption(
         "Experimental demonstration only. "
-    "Not intended for clinical diagnosis  )
+    "Not intended for clinical diagnosis " )
                                                                                                                                         
