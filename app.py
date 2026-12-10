@@ -16,7 +16,7 @@ st.write(
                 "to analyse its ferning pattern."
                 )
 
-                @st.cache_resource
+@st.cache_resource
 def load_model():
 return tf.keras.models.load_model("ferning_model.keras")
 
