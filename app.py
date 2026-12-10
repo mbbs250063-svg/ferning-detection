@@ -18,7 +18,7 @@ st.write(
 
 @st.cache_resource
 def load_model():
-return tf.keras.models.load_model("ferning_model.keras")
+    return tf.keras.models.load_model("ferning_model.keras")
 
 model = load_model()
 
